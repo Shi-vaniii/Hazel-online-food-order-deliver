@@ -1,0 +1,176 @@
+#navbar{
+    height: 45px;
+    width: 100%;
+    margin-top: 20px;
+    border-bottom: 1px solid #dadada;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.logo{
+    height: 130px;
+    width: 200px;
+}
+#nav-left{
+    height: 50px;
+    width: 350px;
+    gap:20px;
+    font-size: 19px;
+    display: flex;
+    align-items: center;
+}
+#nav-left div{
+    transition: 0.3s;
+}
+#home #menu #mobile #contact{
+    color: rgb(96, 96, 96);
+    text-decoration: none;
+}
+#navbar .active{
+    padding-bottom: 2px;
+    border-bottom: 1px solid  #4E220F;  
+    transition: 0.2s ease ;
+}
+#nav-right{
+    height: 50px;
+    gap: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav-right-item1 .nav-right-item2 .nav-right-item3{
+    font-size: 15px;
+}
+.nav-right-item2 {
+    position: relative;
+}
+.nav-right-item1 .nav-right-item2 img{
+    transition: 0.3s ease-in;
+}
+.nav-right-item1 .nav-right-item2 img:hover{
+    transform: scale(1.1);
+}
+.nav-right-item2 .dot{
+    position: absolute;
+    min-width: 10px;
+    min-height: 10px;
+    background-color: #4E220F;
+    border-radius: 5px;
+    top: -8px;
+    right:-8px;
+}
+.nav-right-item3 button{
+    height: 28px;
+    width: 65px;
+    background-color: rgb(91, 91, 166);
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-size: 16px;
+    transition: 0.3s ease-in-out;
+}
+.nav-right-item3 button:hover{
+    background-color:#4E220F;
+    transform: scale(1.1);
+    border-radius: 7px;
+}
+.navbar-profile{
+   position: relative;
+}
+.nav-profile-dropdown{
+    position: absolute;
+    display: none;
+    right: 0;
+    z-index: 1;
+}
+.navbar-profile:hover .nav-profile-dropdown{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color:#fff2ef;
+    border-radius: 4px;
+    border: 1px solid #4E220F;
+    outline: 2px solid white;
+    list-style: none;
+}
+.nav-profile-dropdown li{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+.nav-profile-dropdown img{
+    width: 20px;
+}
+.nav-profile-dropdown li:hover{
+    color: #4E220F;
+}
+
+@media (max-width:1050px){
+    #navbar .logo{
+        width: 140px;
+    }
+    #nav-left{
+        gap:20px;
+    }
+    #home #menu #mobile #contact{
+        font-size: 20px;
+    }
+    #nav-right{
+        gap: 20px;
+    }
+    .nav-right-item1 .nav-right-item2 img{
+        width: 22px;
+    }
+    .nav-right-item3 button{
+        font-size: 15px;
+    }
+}
+@media (max-width:900px){
+    #navbar .logo{
+        width: 120px;
+    }
+    #nav-left{
+        gap:10px;
+        margin-left: 40px;
+        font-size: 15px;
+    }
+    #home #menu #mobile #contact{
+        font-size: 10px;
+    }
+    #nav-right{
+        gap: 10px;
+    }
+    .nav-right-item1 .nav-right-item2 img{
+        width: 20px;
+    }
+    .nav-right-item3 button{
+        height: 25px;
+        width: 62px;
+        font-size: 14px;
+    }
+}
+@media (max-width:750px){
+    #navbar{
+        width: 100%;
+    }
+    #nav-right{
+        margin-left: 15px;
+        gap: 10px;
+    }
+    .nav-right-item1 .nav-right-item2 img{
+        width: 17px;
+    }
+    .nav-right-item3 button{
+        height: 22px;
+        width: 60px;
+        font-size: 13px;
+    }
+    #nav-left{
+        display: none;
+    }
+    #home #menu #mobile #contact{
+        display: none;
+    }
+}

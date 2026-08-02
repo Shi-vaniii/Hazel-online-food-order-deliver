@@ -1,0 +1,20 @@
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 4%;
+}
+.spantag{
+    height: 70px; 
+    width: 500px; 
+}
+.navbar .spantag .xyz{
+    margin-top: -30px;
+    margin-left: -60px;
+    height: 160px;
+    width: 300px;
+    
+}
+.navbar .profile{
+    width:40px;
+}
